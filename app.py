@@ -47,7 +47,7 @@ classes = np.load(CLASSES_PATH)
 
 #Build Web-app
 
-st.page_config(
+st.set_page_config(
     page_title = 'Flower Classification | CNN ',
     page_icon = "🌼",
     layout = 'centered'
