@@ -84,4 +84,7 @@ if uploaded_file is not None:
         st.info(f'### 📈 Confidence : **{confidence:.2f}**')
 
 
-st.markdown()
+st.markdown(
+    "[❤️ Made with love | GitHub](https://github.com/your-username)",
+    unsafe_allow_html=True
+)
